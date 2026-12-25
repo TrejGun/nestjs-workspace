@@ -14,12 +14,12 @@
     "@nestjs/platform-express": "11.1.10",
     "@nestjs/testing": "11.1.10",
     "@safe-global/protocol-kit": "6.1.2",
-    "@safe-global/types-kit": "3.0.0",
-    "viem": "2.43.3"
+    "@safe-global/types-kit": "3.1.0",
+    "viem": "2.58.15"
   },
   "devDependencies": {
     "@types/jest": "30.0.0",
-    "jest": "30.2.0"
+    "jest": "30.5.2"
   },
   "engines": {
     "node": ">=22"
